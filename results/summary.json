@@ -1,0 +1,24 @@
+{
+  "rows": 15936,
+  "first_day": "2005-10-17",
+  "last_day": "2026-11-27",
+  "first_test_year": 2012,
+  "leakage_5_day": {
+    "shuffled": {
+      "accuracy": 0.6291993720565149,
+      "ci_low": 0.6085509804579796,
+      "ci_high": 0.6491468103100847,
+      "auc": 0.6670256944411035
+    },
+    "walk_forward": {
+      "accuracy": 0.5348112535612536,
+      "ci_low": 0.5193666134953588,
+      "ci_high": 0.5500569370132286,
+      "auc": 0.5043910229823654
+    },
+    "always_up": 0.5649928774928775
+  },
+  "shap_rank_stability": 0.8045962732919255,
+  "features_above_noise_in_90pct_of_years": 0,
+  "features": 24
+}

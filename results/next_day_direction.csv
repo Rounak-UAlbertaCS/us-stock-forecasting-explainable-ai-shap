@@ -1,0 +1,5 @@
+model,accuracy,ci_low,ci_high,auc
+Baseline: always up,0.5256,0.5134,0.5369,0.5000
+Logistic regression,0.5092,0.4977,0.5210,0.4948
+Random Forest,0.5105,0.5008,0.5206,0.5035
+LightGBM,0.5151,0.5065,0.5239,0.5084

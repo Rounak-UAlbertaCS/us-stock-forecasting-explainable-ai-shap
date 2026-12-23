@@ -1,0 +1,4 @@
+ticker,rmse_arima,rmse_naive,bias_arima,r2_arima,r2_naive,arima_better
+AAPL,4.5502,4.5211,-0.2535,0.9897,0.9898,not significant
+MSFT,8.0974,8.0347,-0.1292,0.9763,0.9766,no
+IBM,6.7059,6.6422,-0.0402,0.9383,0.9394,no
